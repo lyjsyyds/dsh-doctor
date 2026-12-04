@@ -1,0 +1,15 @@
+# 只把 DSH Doctor 源码送进仓库，工作区里其他东西一律不进。
+# 全部用 / 锚定根目录，避免放行到子目录里的同名文件。
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/BUILD.md
+!/launcher.py
+
+!/dshdoctor/
+!/dshdoctor/*.py
+
+!/build/
+!/build/dshdoctor.ico
+!/build/version_info.txt
